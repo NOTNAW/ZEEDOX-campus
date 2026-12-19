@@ -5,8 +5,8 @@ Statuses describe repository evidence, not aspirations. Scope is intentionally d
 | Milestone | Status | Scope |
 | --- | --- | --- |
 | 0. Engineering foundation | PARTIALLY IMPLEMENTED | Product boundaries, architecture/security notes, status tracker, static setup, and baseline checks. |
-| 1. Platform shell | PARTIALLY IMPLEMENTED | Responsive landing/dashboard shell, navigation, theme and English/Hindi/Gujarati preference controls. No account or server-backed profile. |
-| 2. Student tools | PLANNED | Planner, notes, attendance, timetable, assignments, flashcards, quizzes, progress. |
+| 1. Platform shell | PARTIALLY IMPLEMENTED | Responsive learning dashboard, full navigation, search, local theme/language preferences. No account or server-backed profile. |
+| 2. Student tools | PARTIALLY IMPLEMENTED | Local planner, notes, lesson completion, subject search, and a short quiz. Attendance, timetable, assignments, flashcards, and robust assessment history remain planned. |
 | 3. Optional AI | PLANNED | Server gateway, provider adapters, quotas, privacy controls, no-AI fallback. |
 | 4. Career tools | PLANNED | Career roadmaps, resume/portfolio, sourced opportunities, interviews, skill evidence. |
 | 5. Projects and community | PLANNED | Team projects, community, messaging, notifications, moderation. |

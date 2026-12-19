@@ -1,24 +1,25 @@
 # Implementation status
 
-## Current milestone: 0 and initial shell
+## Current milestone: 1 and learning workspace foundation
 
-**Status: PARTIALLY IMPLEMENTED.** The repository contains an original static product shell, local display preferences, setup instructions, roadmap, and architecture/security notes. This is not a production platform and does not implement authentication, authorization, user records, student tools, AI, jobs, payments, or any external integration.
+**Status: PARTIALLY IMPLEMENTED.** The repository now contains a browser-local learning workspace: searchable catalog of 21 subjects, 5 substantive original starter lessons, syllabus paths for additional subjects, local lesson completion and bookmarks, study tasks, notes, a six-question knowledge check with saved attempts, starter career sequences, data export/deletion, and responsive navigation. This is not a production platform and has no accounts, server-side authorization, cloud persistence, AI provider, sourced opportunities, or community services.
 
 ### Verified in this change
 
 - `python3 -m unittest discover -s tests -v` — passed (3 tests).
-- `python3 -m http.server 8000 --bind 127.0.0.1` — passed; `/`, `/styles.css`, and `/app.js` each returned HTTP 200.
-- `node --check app.js` — passed.
-- `python3 -m py_compile tests/test_foundation.py` — passed.
-- `git diff --check` — passed. Credential/artifact review — pending.
+- `node --check app.js` and `node --check subjects.js` — passed.
+- Headless Chromium workflow — passed: dashboard render, 21 catalog entries, subject search, Python lesson opening and completion persistence, planner task creation, note persistence, and quiz feedback.
+- `git diff --check` — passed.
 
 ### Known limitations and risks
 
-- Preferences use browser local storage. No personal/student data is collected or transmitted.
-- Navigation panels that represent future modules state that they are not available yet.
-- There is no server, authentication, authorization, persistent database, or deployment configuration.
-- Accessibility and responsive behavior received a source-level pass; assistive technology/browser testing remains outstanding.
+- All study data uses browser local storage and is accessible to anyone using the same browser profile. It is not suitable for sensitive data or shared devices.
+- Quiz/history are local-only; no multi-device persistence, account backup, or server validation exists.
+- AI, community, projects, and sourced opportunities are explicitly unavailable. Additional subject entries have outlines only.
+- No server, authentication, authorization, database, or deployment configuration exists.
+- Subject localization selector stores a preference; interface translations are not implemented in this build.
+- Responsive and semantic accessibility received a source-level pass; assistive technology testing remains outstanding.
 
 ### Next
 
-Define backend and data model before implementing accounts, profiles, or student records. Add server-side authorization, consent, export/deletion, migrations, and meaningful tests with that milestone.
+Author additional lessons and assessments. Before supporting accounts or student records, define the backend and data model, server-side authorization, consent, export/deletion, migrations, and multi-user tests.
