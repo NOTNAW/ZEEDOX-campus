@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="ZEEDOX Campus — learn, build, grow, and succeed.">
+  <title>ZEEDOX Campus — Learn. Build. Grow. Succeed.</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="ZEEDOX Campus home"><span class="brand-mark" aria-hidden="true">Z</span><span>ZEEDOX <span class="brand-light">Campus</span></span></a>
+    <div class="top-actions">
+      <label class="sr-only" for="language">Language</label>
+      <select id="language" aria-label="Language">
+        <option value="en">English</option><option value="hi">हिन्दी</option><option value="gu">ગુજરાતી</option>
+      </select>
+      <label class="sr-only" for="theme">Theme</label>
+      <select id="theme" aria-label="Theme">
+        <option value="system" data-i18n="themeSystem">System theme</option><option value="light" data-i18n="themeLight">Light</option><option value="dark" data-i18n="themeDark">Dark</option>
+      </select>
+      <button class="avatar" type="button" aria-label="Profile feature unavailable" title="Profile is not available yet">?</button>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" aria-label="Main navigation">
+      <p class="nav-caption" data-i18n="workspace">Workspace</p>
+      <nav id="navigation">
+        <button class="nav-item active" data-view="home"><span aria-hidden="true">⌂</span><span data-i18n="navHome">Home</span></button>
+        <button class="nav-item" data-view="learn"><span aria-hidden="true">▤</span><span data-i18n="navLearn">Learning</span></button>
+        <button class="nav-item" data-view="build"><span aria-hidden="true">◇</span><span data-i18n="navBuild">Projects</span></button>
+        <button class="nav-item" data-view="grow"><span aria-hidden="true">↗</span><span data-i18n="navGrow">Career & growth</span></button>
+        <button class="nav-item" data-view="community"><span aria-hidden="true">◎</span><span data-i18n="navCommunity">Community</span></button>
+      </nav>
+      <div class="sidebar-note"><span class="status-dot" aria-hidden="true"></span><span data-i18n="privateNote">Your preferences stay on this device</span></div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <section id="home-view" class="view">
+        <div class="welcome-card">
+          <div class="welcome-copy"><p class="eyebrow" data-i18n="welcomeEyebrow">YOUR NEXT CHAPTER STARTS HERE</p><h1 data-i18n="welcomeTitle">Make room for your next big idea.</h1><p class="welcome-description" data-i18n="welcomeDescription">A space to turn what you’re learning into skills, projects, and a future you shape.</p><button class="primary-button" data-view="learn" data-i18n="startLearning">Explore the platform <span aria-hidden="true">→</span></button></div>
+          <div class="journey" aria-label="Learning journey"><span data-i18n="journeyEducation">Education</span><i aria-hidden="true">→</i><span data-i18n="journeySkills">Skills</span><i aria-hidden="true">→</i><span data-i18n="journeyProjects">Projects</span><i aria-hidden="true">→</i><span data-i18n="journeyGrowth">Growth</span></div>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="yourSpace">YOUR SPACE</p><h2 data-i18n="startSmall">Start with what matters to you</h2></div><span class="coming-label" data-i18n="earlyAccess">Early foundation</span></div>
+        <div class="feature-grid">
+          <button class="feature-card" data-view="learn"><span class="feature-icon lavender" aria-hidden="true">▤</span><span class="feature-title" data-i18n="cardLearnTitle">Learn with intention</span><span class="feature-description" data-i18n="cardLearnText">Build habits and make space for focused study.</span><span class="feature-link" data-i18n="explore">Explore <span aria-hidden="true">↗</span></span></button>
+          <button class="feature-card" data-view="build"><span class="feature-icon mint" aria-hidden="true">◇</span><span class="feature-title" data-i18n="cardBuildTitle">Turn ideas into projects</span><span class="feature-description" data-i18n="cardBuildText">Give your curiosity somewhere to go.</span><span class="feature-link" data-i18n="explore">Explore <span aria-hidden="true">↗</span></span></button>
+          <button class="feature-card" data-view="grow"><span class="feature-icon peach" aria-hidden="true">↗</span><span class="feature-title" data-i18n="cardGrowTitle">Shape your next step</span><span class="feature-description" data-i18n="cardGrowText">Connect skills and experience to your future.</span><span class="feature-link" data-i18n="explore">Explore <span aria-hidden="true">↗</span></span></button>
+        </div>
+        <p class="prototype-note" data-i18n="prototypeNote">This is an early product foundation. No account is needed, and no personal data is sent or stored beyond your display preferences on this device.</p>
+      </section>
+      <section id="feature-view" class="view hidden" aria-live="polite">
+        <button class="back-link" data-view="home"><span aria-hidden="true">←</span> <span data-i18n="backHome">Back to home</span></button>
+        <p id="feature-eyebrow" class="eyebrow">EXPLORE</p><h1 id="feature-title"></h1><p id="feature-description" class="feature-lede"></p>
+        <div class="coming-card"><span class="feature-icon lavender" aria-hidden="true">✦</span><div><h2 data-i18n="inProgress">A thoughtful start takes time.</h2><p data-i18n="notAvailable">This part of ZEEDOX Campus is planned, but is not available yet. We’ll build it with care and tell you clearly when it’s ready.</p><p class="small-note" data-i18n="noFake">Nothing here is simulated: no courses, progress, jobs, or AI answers are being presented as real.</p></div></div>
+      </section>
+    </main>
+  </div>
+  <footer><span>ZEEDOX Campus</span><span data-i18n="tagline">Learn. Build. Grow. Succeed.</span></footer>
+</body>
+</html>
