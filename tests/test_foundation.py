@@ -50,6 +50,10 @@ class LearningWorkspaceTests(unittest.TestCase):
         self.assertIn("Classes held", app)
         self.assertIn("Review card", app)
         self.assertIn("Remembered", app)
+        self.assertIn('id="assignment-filter"', app)
+        self.assertIn("data-act=\"edit-assignment\"", app)
+        self.assertIn('id="flashcard-session"', app)
+        self.assertIn("Start review session", app)
 
 
 if __name__ == "__main__":
