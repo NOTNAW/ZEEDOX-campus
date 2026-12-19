@@ -40,6 +40,17 @@ class LearningWorkspaceTests(unittest.TestCase):
         self.assertNotIn("fetch(", app)
         self.assertNotIn("https://", html + app + (ROOT / "styles.css").read_text())
 
+    def test_student_tools_cover_assignments_attendance_and_flashcards(self):
+        html = (ROOT / "index.html").read_text()
+        app = (ROOT / "app.js").read_text()
+        for page in ("assignments", "attendance", "flashcards"):
+            self.assertIn('data-page="' + page + '"', html)
+            self.assertIn("id=\"" + page + "-form\"", app)
+        self.assertIn("Present classes", app)
+        self.assertIn("Classes held", app)
+        self.assertIn("Review card", app)
+        self.assertIn("Remembered", app)
+
 
 if __name__ == "__main__":
     unittest.main()
